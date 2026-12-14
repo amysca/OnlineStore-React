@@ -1,70 +1,117 @@
-# Getting Started with Create React App
+# OnlineStore - Application e-commerce
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+![Logo OnlineStore](public/Logo.png)
 
-## Available Scripts
+## Présentation du projet
 
-In the project directory, you can run:
+OnlineStore est une application web de commerce électronique développée dans le cadre de ma formation en Techniques de l'informatique.
 
-### `npm start`
+Elle permet aux utilisateurs de consulter des produits, de gérer leur panier et de simuler un paiement à travers une interface moderne et intuitive.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Technologies utilisées
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React JS
+- JavaScript
+- HTML5
+- SCSS
+- Firebase Authentication
+- FakeStore API
+- JSON Server
+- Axios
+- React Router DOM
+- Git et GitHub
 
-### `npm test`
+## Fonctionnalités
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Inscription et connexion des utilisateurs
+- Déconnexion
+- Protection des routes
+- Affichage des produits avec Flexbox et Carousel
+- Filtrage des produits par catégorie
+- Tri des produits par prix croissant et décroissant
+- Consultation des détails d'un produit
+- Ajout et suppression des produits du panier
+- Gestion du panier par utilisateur
+- Calcul automatique du montant total
+- Formulaire de livraison
+- Choix du mode de paiement
+- Simulation de paiement par carte bancaire ou PayPal
 
-### `npm run build`
+## Installation et lancement
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Cloner le projet
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/amysca/OnlineStore-React.git
+cd OnlineStore-React
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Installer les dépendances
 
-### `npm run eject`
+```bash
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Préparer la base de données locale
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Créer le fichier `src/assets/bd.json` avec le contenu suivant :
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```json
+{
+    "cart": []
+}
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Lancer JSON Server
 
-## Learn More
+```bash
+npm run server
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Lancer l'application
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Dans un deuxième terminal :
 
-### Code Splitting
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+L'application est accessible à l'adresse :
+http://localhost:3000
 
-### Analyzing the Bundle Size
+## Architecture du projet
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```text
+src/
+├── assets/
+├── components/
+├── pages/
+├── styles/
+├── App.js
+├── Home.js
+├── firebaseConfig.js
+└── index.js
+```
 
-### Making a Progressive Web App
+## Paiement
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Le système de paiement est une simulation.
+Aucune transaction bancaire réelle n'est effectuée.
 
-### Advanced Configuration
+## Compétences développées
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Développement d'interfaces web
+- Consommation d'API REST
+- Authentification avec Firebase
+- Gestion des états avec React Hooks
+- Navigation et protection des routes
+- Gestion des données avec JSON Server
+- Gestion de versions avec Git
 
-### Deployment
+## Auteur
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**AMY CISSE**
 
-### `npm run build` fails to minify
+Étudiante en Techniques de l'informatique.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+GitHub : [amysca](https://github.com/amysca)
