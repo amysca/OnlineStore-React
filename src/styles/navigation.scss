@@ -1,0 +1,85 @@
+.navigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #fce4f3;
+    padding: 15px 10%;
+    box-shadow: 0 2px 5px #dddddd;
+    border-radius: 15px;
+    margin: 10px 30px;
+    box-shadow: 0 3px 8px #e4c9ed;
+
+    a {
+        padding: 10px;
+        margin: 10px;
+        text-decoration: none;
+        color: #6a1b9a;
+        font-size: 16px;
+        font-weight: bold;
+
+        &:hover {
+            color: #ec168c;
+        }
+    }
+
+    .nav-active {
+        border-bottom: 4px solid #ec168c;
+        color: #ec168c;
+    }
+
+    .panier {
+    font-size: 35px;
+    color: #ec168c;
+
+    &:hover {
+        color: #6a1b9a;
+        transform: scale(1.1);
+    }
+}
+
+    .actions {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .affichage {
+        display: flex;
+        gap: 15px;
+
+        button {
+            background-color: white;
+            color: #6a1b9a;
+            border: 1px solid #6a1b9a;
+            border-radius: 5px;
+            padding: 10px;
+            font-size: 22px;
+            cursor: pointer;
+
+            &:hover {
+                background-color: #6a1b9a;
+                color: white;
+            }
+        }
+
+        .active {
+            background-color: #6a1b9a;
+            color: white;
+        }
+    }
+
+    .logout {
+        padding: 10px 20px;
+        background-color: #6a1b9a;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+
+        &:hover {
+            background-color: #ec168c;
+        }
+    }
+}

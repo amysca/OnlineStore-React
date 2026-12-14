@@ -1,0 +1,121 @@
+.login, .register {
+
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fce4f3, #f3e5f5);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px 15px;
+    box-sizing: border-box;
+
+    .logo {
+        margin-bottom: 15px;
+
+        img {
+            width: 300px;
+        }
+    }
+
+    .formulaire {
+
+        width: 400px;
+        max-width: 100%;
+        padding: 30px;
+        box-sizing: border-box;
+
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px #dfc2e5;
+
+        h2 {
+            text-align: center;
+            color: #6a1b9a;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            color: black;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            color: #6a1b9a;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .champ {
+
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            border: 1px solid #d9b9e5;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 20px;
+
+            svg {
+                color: #6a1b9a;
+                font-size: 18px;
+            }
+
+            input {
+                width: 100%;
+                border: none;
+                outline: none;
+                background-color: transparent;
+                font-size: 15px;
+            }
+
+            &:focus-within {
+                border-color: #ec168c;
+            }
+        }
+
+        button {
+
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+
+            background-color: #6a1b9a;
+            color: white;
+
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+
+            transition: 0.3s;
+
+            &:hover {
+                background-color: #ec168c;
+            }
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e8c9ef;
+            margin: 25px 0;
+        }
+
+        .secondaire {
+
+            background-color: white;
+            color: #ec168c;
+            border: 1px solid #ec168c;
+
+            &:hover {
+                background-color: #ec168c;
+                color: white;
+            }
+        }
+    }
+}

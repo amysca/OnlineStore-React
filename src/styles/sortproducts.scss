@@ -1,0 +1,67 @@
+.sortproducts {
+
+    .conteneur {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: #f3e5f5;
+    padding: 15px 4%;
+    gap: 15px;
+    border-radius: 15px;
+    margin: 20px 30px;
+    border: 1px solid #e4c9ed;
+    box-shadow: 0 3px 8px #e4c9ed;
+
+    .titre {
+        margin-right: auto;
+
+        h2 {
+            text-align: left;
+            color: #6a1b9a;
+            font-size: 25px;
+            margin: 0;
+        }
+
+        p {
+            color: #80528f;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+    }
+
+    label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 15px;
+        border: 1px solid #6a1b9a;
+        border-radius: 8px;
+        background-color: white;
+        color: #6a1b9a;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &:hover {
+            background-color: #ec168c;
+            color: white;
+            border-color: #ec168c;
+        }
+
+        &:has(input:checked) {
+            background-color: #ec168c;
+            color: white;
+            border-color: #ec168c;
+        }
+    }
+
+    input[type="radio"] {
+        accent-color: #6a1b9a;
+        cursor: pointer;
+    }
+}
+
+    h2 {
+        text-align: center;
+        color: #6a1b9a;
+    }
+}
